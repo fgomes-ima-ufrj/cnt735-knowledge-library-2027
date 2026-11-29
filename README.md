@@ -1,3 +1,3 @@
-CNT735 Knowledge Library — edição educacional 2027
+CNT735 Knowledge Library — edição educacional 2027 R3
 
-Adaptação da interface R1. 379 registros documentais, 21 laboratórios, 21 referências ao mesmo pacote de notebooks e 1 Workbench. Core excluído até confirmação de autorização integral. Nenhum conteúdo de auditoria ou CAP22 incorporado. Flashcards e glossários somente de fontes com SHA-256 autorizado no catálogo. Teste remoto individual pendente.
+723 registros: 422 preservados da R2 e 301 imagens (21 mapas, 21 infográficos, 259 figuras). Imagens hospedadas no repositório da galeria; nenhuma duplicação física. 420 flashcards e 371 termos preservados. Scientific Core não incluído até autorização integral; glossários CAP11 e CAP12 não acrescentados sem fonte. CAP22 e documentos internos excluídos. SHA-256 das imagens conferido localmente; acesso remoto individual não integralmente verificado.
